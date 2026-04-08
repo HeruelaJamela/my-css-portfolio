@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My HTML Portfolio</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Link to CSS stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Checkbox Hack for Dark Mode WITHOUT JavaScript -->
+    <input type="checkbox" id="theme-toggle" class="theme-checkbox">
+    
+    <div class="page-wrapper">
+        <!-- Header & Navigation -->
+        <header class="navbar">
+            <div class="logo">
+                <h1>Jamela Aisha C. Heruela</h1>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="#aboutMeId">About</a>
+                <a href="#skillsId">Skills</a>
+                <a href="#projectsId">Projects</a>
+                <a href="#contactId">Contact</a>
+                
+                <!-- Dark Mode Toggle Button -->
+                <div class="theme-switch-wrapper">
+                    <label class="theme-label" for="theme-toggle">
+                        <span class="theme-icon light-icon">☀️</span>
+                        <span class="theme-icon dark-icon">🌙</span>
+                        <span class="theme-slider"></span>
+                    </label>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Hero / Intro -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h2 class="hero-title">Aspiring Web Developer</h2>
+                    <p class="hero-subtitle">Exploring the web with HTML, CSS, and JavaScript</p>
+                </div>
+            </section>
+
+            <!-- About Me Section -->
+            <section id="aboutMeId" class="section">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <img class="profile-pic" src="/images/A22A3089.jpg" alt="profile picture" onerror="this.src='https://ui-avatars.com/api/?name=Jamela+Heruela&background=random&size=150'">
+                    <div class="about-text">
+                        <p>
+                            I am a student learning a web development.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills -->
+            <section id="skillsId" class="section">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">HTML5</div>
+                    <div class="skill-card">CSS3</div>
+                    <div class="skill-card">JavaScript</div>
+                </div>
+            </section>
+
+            <!-- Project Sections -->
+            <section id="projectsId" class="section">
+                <h2 class="section-title">My Projects</h2>
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>HTML IT Portal Iframe</h3>
+                            <p>Simple HTML IT portal iframe project exploring embedded content.</p>
+                        </div>
+                        <div class="project-links">
+                            <a class="btn btn-outline" href="https://github.com/HeruelaJamela/html-IT-portal-iframe-heruela-jamela" target="_blank">View Code</a>
+                            <a class="btn btn-solid" href="https://html-it-portal-iframe-heruela-jamel.vercel.app/" target="_blank">Live Demo</a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>HTML IT Project Demo</h3>
+                            <p>Simple HTML IT project demo displaying foundational HTML knowledge.</p>
+                        </div>
+                        <div class="project-links">
+                            <a class="btn btn-outline" href="https://github.com/HeruelaJamela/html-it-project-demo-heruela-jamela" target="_blank">View Code</a>
+                            <a class="btn btn-solid" href="https://html-it-project-demo-heruela-jamela.vercel.app/" target="_blank">Live Demo</a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>HTML Student Registration Form</h3>
+                            <p>An HTML inputs and form validation project designed for student registration.</p>
+                        </div>
+                        <div class="project-links">
+                            <a class="btn btn-outline" href="https://github.com/HeruelaJamela/html-student-registratioon-form-heruela-jamela" target="_blank">View Code</a>
+                            <a class="btn btn-solid" href="https://html-student-registratioon-form-her.vercel.app/" target="_blank">Live Demo</a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>HTML Study Playlist</h3>
+                            <p>Simple conceptual HTML study playlist linking different digital assets.</p>
+                        </div>
+                        <div class="project-links">
+                            <a class="btn btn-outline" href="https://github.com/HeruelaJamela/html-study-playlist.-heruela-jamela" target="_blank">View Code</a>
+                            <a class="btn btn-solid" href="https://html-study-playlist-heruela-jamela.vercel.app/" target="_blank">Live Demo</a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>HTML Students Schedule</h3>
+                            <p>Table-based schedule layout using semantic HTML.</p>
+                        </div>
+                        <div class="project-links">
+                            <a class="btn btn-outline" href="https://github.com/HeruelaJamela/html-IT-students-schedule-heruela-jamela" target="_blank">View Code</a>
+                            <a class="btn btn-solid" href="https://html-it-students-schedule-heruela-j.vercel.app/" target="_blank">Live Demo</a>
+                        </div>
+                    </article>
+                    
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>HTML User Account Creation</h3>
+                            <p>Simple account creation UI with labeled inputs.</p>
+                        </div>
+                        <div class="project-links">
+                            <a class="btn btn-outline" href="https://github.com/HeruelaJamela/-html-user-account-creation-heruela-jamela" target="_blank">View Code</a>
+                            <a class="btn btn-solid" href="https://html-user-account-creation-heruela.vercel.app/" target="_blank">Live Demo</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Contact section -->
+            <section id="contactId" class="section contact-section">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <span class="contact-icon">📱</span>
+                        <p><strong>09622864548</strong></p>
+                    </div>
+                    <div class="contact-card">
+                        <span class="contact-icon">✉️</span>
+                        <p><strong><a href="mailto:jamelaheruela@gmail.com">jamelaheruela@gmail.com</a></strong></p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <p>&copy; heruelaJamela2026</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
